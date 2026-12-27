@@ -1,4 +1,3 @@
-import { SiteHeader } from '../../../shared/components/SiteHeader';
 import {
   useCallback,
   useEffect,
@@ -719,4 +718,4 @@ function freshSeed(previous: number) {
   return seed === previous ? (seed + 1) >>> 0 : seed;
 }
 
-createRoot(document.getElementById('root')!).render(<><SiteHeader /><App /></>);
+createRoot(document.getElementById('root')!).render(<App />);
