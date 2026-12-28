@@ -1,4 +1,3 @@
-import { SiteHeader } from '../../../shared/components/SiteHeader';
 import { StrictMode, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
@@ -851,7 +850,6 @@ function App() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <SiteHeader />
       <main id="main">
         {state && (
           <button className="text-button" onClick={() => navigate(null)}>

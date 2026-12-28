@@ -1,4 +1,3 @@
-import { SiteHeader } from '../../../shared/components/SiteHeader';
 import { StrictMode, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
@@ -221,7 +220,6 @@ function App() {
 
   return (
     <>
-      {ready && <SiteHeader />}
       <div className={`page ${ready ? '' : 'play-page'}`}>
         <main
           className={ready ? '' : `play-screen ${finished ? 'is-finished' : ''}`}
